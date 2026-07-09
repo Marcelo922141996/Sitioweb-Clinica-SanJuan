@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Inicio - Clínica San Juan | Jaén, Cajamarca, Perú</title>
+  <meta name="description"
+    content="Clínica San Juan en Jaén, Cajamarca, Perú. Más de 25 especialidades médicas, atención de emergencias 24/7, laboratorio, farmacia y convenio con IAFAS EP. La clínica del pueblo.">
+  <meta name="keywords"
+    content="Clínica San Juan, Jaén, Cajamarca, Perú, clínica, hospital, médicos, emergencias, especialidades médicas, laboratorio, farmacia, botica, internamiento, IAFAS EP, SOAT, AFOCAT">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Montserrat:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Custom CSS: mejoras de layout (hero badges, tarjeta flotante, carruseles) -->
+  <link href="assets/css/custom.css" rel="stylesheet">
+
+  <!-- Ajustes puntuales: video institucional (CTA) -->
+  <style>
+    /* ===== Video institucional en la sección "Excelencia Médica a tu Servicio, Cada Día" ===== */
+    #call-to-action .video-container {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.18);
+    }
+
+    #call-to-action .yt-facade {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: pointer;
+      border: 0;
+      padding: 0;
+      background: #000;
+    }
+
+    #call-to-action .yt-facade-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    #call-to-action .yt-play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s ease, background 0.25s ease;
+      pointer-events: none;
+    }
+
+    #call-to-action .yt-play-btn i {
+      font-size: 28px;
+      color: #1a3fa0;
+      margin-left: 4px;
+    }
+
+    #call-to-action .yt-facade:hover .yt-play-btn {
+      transform: translate(-50%, -50%) scale(1.08);
+      background: #ffffff;
+    }
+
+    /* Contenedor donde la API de YouTube inyecta su propio <iframe> */
+    #call-to-action .yt-player-host {
+      width: 100%;
+      height: 100%;
+    }
+
+    #call-to-action .yt-player-host iframe {
+      width: 100% !important;
+      height: 100% !important;
+      border: 0;
+      display: block;
+    }
+
+    /* Alternativa mostrada solo si YouTube reporta un error de reproducción
+       (por ejemplo, si el propietario del video deshabilitó la incrustación) */
+    #call-to-action .yt-fallback-link {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #0f172a;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      text-align: center;
+      padding: 16px;
+    }
+
+    #call-to-action .yt-fallback-link i {
+      font-size: 20px;
+      color: #ff0000;
+    }
+
+    #call-to-action .yt-fallback-link:hover {
+      background: #1e293b;
+      color: #ffffff;
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header fixed-top">
+
+    <div class="topbar d-flex align-items-center dark-background">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center">
+            <a href="mailto:Clinicasanjuansrl@gmail.com">Clinicasanjuansrl@gmail.com</a>
+          </i>
+          <i class="bi bi-whatsapp d-flex align-items-center ms-4">
+            <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener">WhatsApp: 956 143 256</a>
+          </i>
+        </div>
+        <div class="social-links d-none d-md-flex align-items-center">
+          <a href="https://www.facebook.com/clinicasanjuan.jaen/?locale=es_LA" class="facebook" target="_blank"
+            rel="noopener" title="Facebook - Clínica San Juan"><i class="bi bi-facebook"></i></a>
+          <a href="https://www.instagram.com/clinicasanjuan_jaen/?hl=es" class="instagram" target="_blank"
+            rel="noopener" title="Instagram - Clínica San Juan"><i class="bi bi-instagram"></i></a>
+          <a href="https://www.tiktok.com/@clinicasanjuan.jaen" class="tiktok" target="_blank" rel="noopener"
+            title="TikTok - Clínica San Juan"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div><!-- End Top Bar -->
+
+    <div class="branding d-flex align-items-center">
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <h1 class="sitename">Clínica San Juan</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="index.html" class="active">Inicio</a></li>
+            <li><a href="about.html">Nosotros</a></li>
+            <li><a href="departments.html">Especialidades y Servicios</a></li>
+            <li><a href="doctors.html">Equipo Médico</a></li>
+            <li><a href="contact.html">Contacto</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+      </div>
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <div class="hero-content">
+              <div class="trust-badges trust-badges--fixed mb-4" data-aos="fade-right" data-aos-delay="200">
+                <div class="badge-item">
+                  <i class="bi bi-shield-check"></i>
+                  <span>Más de 19 Años</span>
+                </div>
+                <div class="badge-item">
+                  <i class="bi bi-clock"></i>
+                  <span>Emergencia 24/7</span>
+                </div>
+                <div class="badge-item">
+                  <i class="bi bi-check-circle"></i>
+                  <span>Convenio IAFAS EP</span>
+                </div>
+              </div>
+
+              <h1 data-aos="fade-right" data-aos-delay="300">
+                La Clínica del Pueblo: Atención Médica con <span class="highlight">Calidez</span> en Jaén
+              </h1>
+
+              <p class="hero-description" data-aos="fade-right" data-aos-delay="400">
+                Clínica San Juan es un establecimiento de salud con internamiento, con más de 19 años de trayectoria
+                en Jaén. Ofrecemos más de 25 especialidades médicas, con atención de emergencias las 24 horas,
+                laboratorio y farmacia (Botica San Juan) integrada.
+              </p>
+
+              <div class="hero-stats mb-4" data-aos="fade-right" data-aos-delay="500">
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="19" data-purecounter-duration="2"
+                      class="purecounter"></span>+</h3>
+                  <p>Años de Trayectoria</p>
+                </div>
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="25" data-purecounter-duration="2"
+                      class="purecounter"></span>+</h3>
+                  <p>Especialidades Médicas</p>
+                </div>
+                <div class="stat-item">
+                  <h3><span data-purecounter-start="0" data-purecounter-end="24" data-purecounter-duration="2"
+                      class="purecounter"></span>/7</h3>
+                  <p>Emergencias</p>
+                </div>
+              </div>
+
+              <div class="hero-actions" data-aos="fade-right" data-aos-delay="600">
+                <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="btn btn-primary">Reservar
+                  Cita por WhatsApp</a>
+                <a href="about.html" class="btn btn-outline">Conócenos</a>
+              </div>
+
+              <div class="emergency-contact" data-aos="fade-right" data-aos-delay="700">
+                <div class="emergency-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div class="emergency-info">
+                  <small>Línea de Emergencias</small>
+                  <strong><a href="tel:+51076431864" style="color: inherit; text-decoration: none;">(076) 431864</a></strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+              <div class="main-image">
+                <img src="assets/img/health/staff-10.webp" alt="Equipo médico de Clínica San Juan" class="img-fluid">
+                <div class="floating-card appointment-card appointment-card--compact">
+                  <div class="card-icon">
+                    <i class="bi bi-calendar-check"></i>
+                  </div>
+                  <div class="card-content">
+                    <h6>Separa tu cita</h6>
+                    <p>Lun-Vie 7am-7pm</p>
+                    <small>Emergencias 24/7</small>
+                  </div>
+                </div>
+              </div>
+              <div class="background-elements">
+                <div class="element element-1"></div>
+                <div class="element element-2"></div>
+                <div class="element element-3"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <!-- Home About Section -->
+    <section id="home-about" class="home-about section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-5 mb-lg-0" data-aos="fade-right" data-aos-delay="200">
+            <div class="about-content">
+              <h2 class="section-heading">Compromiso Real con la Salud de Jaén</h2>
+              <p class="lead-text">Clínica San Juan (razón social: Clínica y Botica San Juan S.R.L.) opera como
+                establecimiento de salud con internamiento en Calle Túpac Amaru N° 695, sector Morro Solar, Jaén,
+                Cajamarca (Ubigeo 060801).</p>
+
+              <p>Contamos con un equipo multidisciplinario comprometido con brindar una atención cálida, oportuna y de
+                calidad a la comunidad de Jaén y la región norte del país. Trabajamos con seguros particulares, SOAT,
+                AFOCAT y contamos con convenio firmado con IAFAS EP (Institución Administradora de Fondos de
+                Aseguramiento en Salud del Ejército del Perú) para atender a la familia militar de la región.</p>
+
+              <div class="stats-grid">
+                <div class="stat-item">
+                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="25"
+                    data-purecounter-duration="1"></div>
+                  <div class="stat-label">Especialidades Médicas</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="19"
+                    data-purecounter-duration="1"></div>
+                  <div class="stat-label">Años de Trayectoria</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="5"
+                    data-purecounter-duration="1"></div>
+                  <div class="stat-label">Ambientes Principales</div>
+                </div>
+              </div>
+
+              <div class="cta-section">
+                <a href="about.html" class="btn-primary">Conócenos más</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-visual">
+              <div class="main-image">
+                <img src="assets/img/health/facilities-9.webp" alt="Instalaciones de Clínica San Juan"
+                  class="img-fluid">
+              </div>
+              <div class="floating-card">
+                <div class="card-content">
+                  <div class="icon">
+                    <i class="bi bi-heart-pulse"></i>
+                  </div>
+                  <div class="card-text">
+                    <h4>Emergencia 24/7</h4>
+                    <p>Siempre disponibles cuando nos necesitas</p>
+                  </div>
+                </div>
+              </div>
+              <div class="experience-badge">
+                <div class="badge-content">
+                  <span class="years">19+</span>
+                  <span class="text">Años de Confianza</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Home About Section -->
+
+    <!-- Especialidades Section -->
+    <section id="featured-departments" class="featured-departments section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nuestras Especialidades</h2>
+        <p>Contamos con especialidades médicas principales para cuidar la salud de toda tu familia en Jaén y la región.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="specialty-carousel-wrapper">
+          <button type="button" class="carousel-nav-btn carousel-nav-btn--prev" id="specialtyPrev"
+            aria-label="Especialidad anterior">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+
+          <div class="specialty-carousel" id="specialtyCarousel">
+
+            <div class="specialty-slide">
+              <div class="specialty-slide-image">
+                <img src="assets/img/health/maternal-2.webp" alt="Ginecología y Obstetricia" class="img-fluid"
+                  loading="lazy">
+              </div>
+              <div class="specialty-slide-body">
+                <span class="specialty-slide-tag">Atención Especializada</span>
+                <h3>Ginecología y Obstetricia</h3>
+                <p>Acompañamos a la mujer en cada etapa: control prenatal 24/7, atención del parto, puerperio,
+                  ginecología estética y salud ginecológica integral.</p>
+                <a href="departments.html#ginecologia" class="specialty-slide-link">Ver más <i
+                    class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="specialty-slide">
+              <div class="specialty-slide-image">
+                <img src="assets/img/health/orthopedics-4.webp" alt="Traumatología y Ortopedia" class="img-fluid"
+                  loading="lazy">
+              </div>
+              <div class="specialty-slide-body">
+                <span class="specialty-slide-tag">Atención Experta</span>
+                <h3>Traumatología y Ortopedia</h3>
+                <p>Diagnóstico y tratamiento de fracturas, lesiones musculoesqueléticas y enfermedades
+                  degenerativas articulares, con cirugía programada.</p>
+                <a href="departments.html#traumatologia" class="specialty-slide-link">Ver más <i
+                    class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="specialty-slide">
+              <div class="specialty-slide-image">
+                <img src="assets/img/health/pediatrics-3.webp" alt="Pediatría y Neonatología" class="img-fluid"
+                  loading="lazy">
+              </div>
+              <div class="specialty-slide-body">
+                <span class="specialty-slide-tag">Atención Integral</span>
+                <h3>Pediatría y Neonatología</h3>
+                <p>Atención médica integral para recién nacidos, niños y adolescentes, desde el nacimiento hasta
+                  el control del crecimiento y desarrollo.</p>
+                <a href="departments.html#pediatria" class="specialty-slide-link">Ver más <i
+                    class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="specialty-slide">
+              <div class="specialty-slide-image">
+                <img src="assets/img/health/surgery-2.webp" alt="Cirugía General y Pediátrica" class="img-fluid"
+                  loading="lazy">
+              </div>
+              <div class="specialty-slide-body">
+                <span class="specialty-slide-tag">Atención Quirúrgica</span>
+                <h3>Cirugía General y Pediátrica</h3>
+                <p>Procedimientos quirúrgicos electivos y de urgencia para adultos y niños, con equipamiento
+                  moderno y cirugía laparoscópica.</p>
+                <a href="departments.html#cirugia" class="specialty-slide-link">Ver más <i
+                    class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <div class="specialty-slide">
+              <div class="specialty-slide-image">
+                <img src="assets/img/health/cardiology-3.webp" alt="Medicina Interna y Cardiología"
+                  class="img-fluid" loading="lazy">
+              </div>
+              <div class="specialty-slide-body">
+                <span class="specialty-slide-tag">Atención del Adulto</span>
+                <h3>Medicina Interna y Cardiología</h3>
+                <p>Diagnóstico y manejo integral de enfermedades del adulto: diabetes, hipertensión y condiciones
+                  crónicas.</p>
+                <a href="departments.html#medicina-interna" class="specialty-slide-link">Ver más <i
+                    class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+
+          </div>
+
+          <button type="button" class="carousel-nav-btn carousel-nav-btn--next" id="specialtyNext"
+            aria-label="Siguiente especialidad">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+
+        <div class="emergency-banner" data-aos="fade-up" data-aos-delay="400">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <div class="emergency-content">
+                <h3>Servicio de Emergencias disponible las 24 horas</h3>
+                <p>Nuestra área de emergencias cuenta con equipamiento moderno y un equipo médico capacitado
+                  para brindar atención inmediata todos los días del año.</p>
+              </div>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="tel:+51076431864" class="emergency-btn">
+                <i class="bi bi-telephone-fill"></i>
+                Llamar Emergencias: (076) 431864
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Especialidades Section -->
+
+    <!-- Servicios Section -->
+    <section id="featured-services" class="featured-services section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nuestros Servicios</h2>
+        <p>Atención completa bajo un mismo techo: consultas, emergencias, laboratorio, farmacia, rehabilitación,
+          internamiento y más.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row g-0">
+
+          <div class="col-lg-8" data-aos="fade-right" data-aos-delay="200">
+            <div class="featured-service-main">
+              <div class="service-image-wrapper">
+                <img src="assets/img/health/consultation-4.webp" alt="Atención integral Clínica San Juan"
+                  class="img-fluid" loading="lazy">
+                <div class="service-overlay">
+                  <div class="service-badge">
+                    <i class="bi bi-heart-pulse"></i>
+                    <span>Emergencias 24/7</span>
+                  </div>
+                </div>
+              </div>
+              <div class="service-details">
+                <h2>Atención Integral de Salud</h2>
+                <p>En Clínica San Juan ofrecemos una gama completa de servicios médicos para que usted y su familia
+                  reciban la mejor atención sin necesidad de acudir a otro establecimiento.</p>
+                <a href="departments.html" class="main-cta">Ver todos nuestros servicios</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-left" data-aos-delay="300">
+            <div class="services-sidebar">
+
+              <div class="service-item" data-aos="fade-up" data-aos-delay="400">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-capsule"></i>
+                </div>
+                <div class="service-info">
+                  <h4>Farmacia y Botica</h4>
+                  <p>Botica San Juan: dispensación de medicamentos las 24 horas, con stock para pacientes
+                    hospitalizados y de consulta externa.</p>
+                  <a href="departments.html#farmacia" class="service-link">Ver más</a>
+                </div>
+              </div>
+
+              <div class="service-item" data-aos="fade-up" data-aos-delay="500">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-bandaid"></i>
+                </div>
+                <div class="service-info">
+                  <h4>Centro Quirúrgico</h4>
+                  <p>Sala de operaciones equipada con cialíticas de nueva generación (2026), para cirugías electivas
+                    y de emergencia con anestesiología y cuidados postoperatorios.</p>
+                  <a href="departments.html#centro-quirurgico" class="service-link">Ver más</a>
+                </div>
+              </div>
+
+              <div class="service-item" data-aos="fade-up" data-aos-delay="600">
+                <div class="service-icon-wrapper">
+                  <i class="bi bi-activity"></i>
+                </div>
+                <div class="service-info">
+                  <h4>Laboratorio y Rayos X</h4>
+                  <p>Análisis clínicos, hematológicos, microbiológicos y bioquímicos, además de rayos X y ecografías
+                    con resultados oportunos.</p>
+                  <a href="departments.html#laboratorio" class="service-link">Ver más</a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <div class="specialties-grid" data-aos="fade-up" data-aos-delay="300">
+          <div class="row align-items-center">
+
+            <div class="col-lg-3 col-md-6">
+              <div class="specialty-card">
+                <div class="specialty-image">
+                  <img src="assets/img/health/maternal-2.webp" alt="Atención Materna - Clínica San Juan"
+                    class="img-fluid" loading="lazy">
+                </div>
+                <div class="specialty-content">
+                  <h5>Atención Materna</h5>
+                  <span>Control prenatal 24/7 y parto seguro</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="specialty-card">
+                <div class="specialty-image">
+                  <img src="assets/img/health/vaccination-3.webp" alt="Pediatría - Clínica San Juan" class="img-fluid"
+                    loading="lazy">
+                </div>
+                <div class="specialty-content">
+                  <h5>Pediatría y Neonatología</h5>
+                  <span>Salud integral del niño y adolescente</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="specialty-card">
+                <div class="specialty-image">
+                  <img src="assets/img/health/emergency-1.webp" alt="Emergencias 24h - Clínica San Juan"
+                    class="img-fluid" loading="lazy">
+                </div>
+                <div class="specialty-content">
+                  <h5>Emergencias 24h</h5>
+                  <span>Atención inmediata todos los días</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6">
+              <div class="specialty-card">
+                <div class="specialty-image">
+                  <img src="assets/img/health/facilities-6.webp" alt="Oftalmología - Clínica San Juan" class="img-fluid"
+                    loading="lazy">
+                </div>
+                <div class="specialty-content">
+                  <h5>Oftalmología</h5>
+                  <span>Retina, vítreo, cataratas y más</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="ambientes-section mt-5" data-aos="fade-up" data-aos-delay="200">
+          <h3 class="text-center mb-4">Conoce Nuestros Ambientes</h3>
+          <div class="ambientes-grid">
+            <div class="ambiente-card ambiente-card--large">
+              <img src="assets/img/health/facilities-6.webp" alt="Instalaciones Principales" class="img-fluid" loading="lazy">
+              <div class="ambiente-card-overlay">
+                <p>Instalaciones Principales</p>
+              </div>
+            </div>
+            <div class="ambiente-card">
+              <img src="assets/img/gallery/gallery-1.webp" alt="Consultorio" class="img-fluid" loading="lazy">
+              <div class="ambiente-card-overlay">
+                <p>Consultorio</p>
+              </div>
+            </div>
+            <div class="ambiente-card">
+              <img src="assets/img/gallery/gallery-2.webp" alt="Sala de Espera" class="img-fluid" loading="lazy">
+              <div class="ambiente-card-overlay">
+                <p>Sala de Espera</p>
+              </div>
+            </div>
+            <div class="ambiente-card">
+              <img src="assets/img/gallery/gallery-3.webp" alt="Centro Quirúrgico" class="img-fluid" loading="lazy">
+              <div class="ambiente-card-overlay">
+                <p>Centro Quirúrgico</p>
+              </div>
+            </div>
+            <div class="ambiente-card">
+              <img src="assets/img/gallery/gallery-4.webp" alt="Laboratorio" class="img-fluid" loading="lazy">
+              <div class="ambiente-card-overlay">
+                <p>Laboratorio</p>
+              </div>
+            </div>
+          </div>
+          <div class="text-center mt-4">
+            <a href="about.html" class="btn-view-all">
+              Ver más
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Servicios Section -->
+
+    <!-- Equipo Médico Section -->
+    <section id="doctors" class="doctors section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nuestro Equipo Médico</h2>
+        <p>Profesionales de la salud comprometidos con tu bienestar en cada especialidad.</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="doctor-card">
+              <div class="doctor-image">
+                <img src="assets/img/health/staff-1.webp" alt="Dra. María Elena Gutiérrez Vásquez - Ginecología y Obstetricia"
+                  class="img-fluid">
+                <div class="doctor-overlay">
+                </div>
+              </div>
+              <div class="doctor-content">
+                <h4>Dra. María Elena Gutiérrez Vásquez</h4>
+                <span class="specialty">Ginecología y Obstetricia</span>
+                <p>Profesional capacitada para brindar atención integral a la mujer en todas las etapas de su vida.</p>
+                <div class="doctor-meta">
+                  <div class="experience">
+                    <i class="bi bi-shield-check"></i>
+                    <span>CMP Certificado</span>
+                  </div>
+                </div>
+                <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20con%20la%20Dra.%20Mar%C3%ADa%20Elena%20Guti%C3%A9rrez%20V%C3%A1squez%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="btn-appointment">Reservar Cita</a>
+              </div>
+            </div>
+          </div><!-- End Doctor Card -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="doctor-card">
+              <div class="doctor-image">
+                <img src="assets/img/health/staff-2.webp" alt="Dr. Carlos Alberto Mendoza Rojas - Cirugía General" class="img-fluid">
+                <div class="doctor-overlay">
+                </div>
+              </div>
+              <div class="doctor-content">
+                <h4>Dr. Carlos Alberto Mendoza Rojas</h4>
+                <span class="specialty">Cirugía General</span>
+                <p>Experto en intervenciones quirúrgicas laparoscópicas y cirugías de alta complejidad.</p>
+                <div class="doctor-meta">
+                  <div class="experience">
+                    <i class="bi bi-shield-check"></i>
+                    <span>CMP Certificado</span>
+                  </div>
+                </div>
+                <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20con%20el%20Dr.%20Carlos%20Alberto%20Mendoza%20Rojas%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="btn-appointment">Reservar Cita</a>
+              </div>
+            </div>
+          </div><!-- End Doctor Card -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="doctor-card">
+              <div class="doctor-image">
+                <img src="assets/img/health/staff-3.webp" alt="Dr. Luis Fernando Paredes Medina - Traumatología" class="img-fluid">
+                <div class="doctor-overlay">
+                </div>
+              </div>
+              <div class="doctor-content">
+                <h4>Dr. Luis Fernando Paredes Medina</h4>
+                <span class="specialty">Traumatología</span>
+                <p>Diagnóstico y tratamiento oportuno de lesiones óseas, articulares y musculares.</p>
+                <div class="doctor-meta">
+                  <div class="experience">
+                    <i class="bi bi-shield-check"></i>
+                    <span>CMP Certificado</span>
+                  </div>
+                </div>
+                <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20con%20el%20Dr.%20Luis%20Fernando%20Paredes%20Medina%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="btn-appointment">Reservar Cita</a>
+              </div>
+            </div>
+          </div><!-- End Doctor Card -->
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="doctor-card">
+              <div class="doctor-image">
+                <img src="assets/img/health/staff-4.webp" alt="Dra. Ana Lucía Torres Vega - Pediatría" class="img-fluid">
+                <div class="doctor-overlay">
+                </div>
+              </div>
+              <div class="doctor-content">
+                <h4>Dra. Ana Lucía Torres Vega</h4>
+                <span class="specialty">Pediatría</span>
+                <p>Atención empática y profesional para el cuidado de la salud de los más pequeños.</p>
+                <div class="doctor-meta">
+                  <div class="experience">
+                    <i class="bi bi-shield-check"></i>
+                    <span>CMP Certificado</span>
+                  </div>
+                </div>
+                <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20con%20la%20Dra.%20Ana%20Luc%C3%ADa%20Torres%20Vega%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="btn-appointment">Reservar Cita</a>
+              </div>
+            </div>
+          </div><!-- End Doctor Card -->
+        </div>
+
+        <div class="text-center mt-5" data-aos="fade-up" data-aos-delay="300">
+          <p class="text-muted">
+            ¿Deseas conocer al especialista que te atenderá? Escríbenos por WhatsApp al 956 143 256 y con gusto
+            te orientamos.
+          </p>
+          <a href="doctors.html" class="btn-view-all">
+            Ver más
+            <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section><!-- /Equipo Médico Section -->
+
+    <!-- Convenios Section -->
+    <section id="convenios" class="convenios section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Seguros y Convenios</h2>
+        <p>Trabajamos con los principales seguros para que tu atención sea más accesible.</p>
+      </div>
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="convenios-static">
+          <div class="convenio-logo"><img src="assets/img/Convenios/particulares.webp" alt="Seguros Particulares" loading="lazy"></div>
+          <div class="convenio-logo"><img src="assets/img/Convenios/soat.webp" alt="SOAT" loading="lazy"></div>
+          <div class="convenio-logo"><img src="assets/img/Convenios/afocat.webp" alt="AFOCAT" loading="lazy"></div>
+          <div class="convenio-logo"><img src="assets/img/Convenios/iafas.webp" alt="Convenio IAFAS EP - Familia Militar" loading="lazy"></div>
+        </div>
+      </div>
+    </section><!-- /Convenios Section -->
+
+    <!-- Call To Action Section -->
+    <section id="call-to-action" class="call-to-action section light-background">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="hero-content">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <div class="content-wrapper" data-aos="fade-up" data-aos-delay="200">
+                <h1>Excelencia Médica a tu Servicio, Cada Día</h1>
+                <p>En Clínica San Juan nos dedicamos a cuidar tu salud con calidez y profesionalismo. Agenda tu
+                  consulta hoy mismo y recibe atención de calidad en Jaén, Cajamarca.</p>
+
+                <div class="cta-wrapper">
+                  <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20en%20Cl%C3%ADnica%20San%20Juan.%20%C2%BFPodr%C3%ADan%20ayudarme%3F" target="_blank" rel="noopener" class="primary-cta">
+                    <span>Reservar por WhatsApp</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                  <a href="departments.html" class="secondary-cta">
+                    <span>Ver Servicios</span>
+                    <i class="bi bi-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="video-container" data-aos="fade-left" data-aos-delay="300">
+                <div class="yt-facade" id="ytFacade" data-video-id="YdHTNLOrzjw" role="button" tabindex="0"
+                  aria-label="Reproducir video institucional de Clínica San Juan">
+                  <img src="https://img.youtube.com/vi/YdHTNLOrzjw/maxresdefault.jpg"
+                    alt="Video institucional Clínica San Juan" class="yt-facade-thumb img-fluid" loading="lazy">
+                  <div class="yt-play-btn">
+                    <i class="bi bi-play-fill"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="features-section">
+          <div class="row g-0">
+            <div class="col-lg-4">
+              <div class="feature-block" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                <h3>Equipamiento Moderno</h3>
+                <p>Contamos con tecnología diagnóstica y terapéutica, incluyendo cialíticas de nueva generación,
+                  para un tratamiento preciso y oportuno.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="feature-block" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon"><i class="bi bi-clock"></i></div>
+                <h3>Atención 24 horas</h3>
+                <p>Nuestra área de emergencias, farmacia y laboratorio están disponibles las 24 horas del día,
+                  los 7 días de la semana.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="feature-block" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-icon"><i class="bi bi-people"></i></div>
+                <h3>Equipo Comprometido</h3>
+                <p>Más de 25 especialidades médicas atendidas por profesionales de la salud con vocación de
+                  servicio y experiencia en la región.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-block">
+          <div class="row">
+            <div class="col-lg-8">
+              <div class="contact-content" data-aos="fade-up" data-aos-delay="200">
+                <h2>¿Necesitas atención médica inmediata?</h2>
+                <p>Nuestro equipo de emergencias está disponible las 24 horas para brindarte el apoyo médico
+                  que necesitas en el momento preciso.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="contact-actions" data-aos="fade-up" data-aos-delay="300">
+                <a href="tel:+51076431864" class="emergency-call">
+                  <i class="bi bi-telephone"></i>
+                  <span>(076) 431864</span>
+                </a>
+                <a href="contact.html" class="contact-link">Cómo llegar</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- /Call To Action Section -->
+
+  </main>
+
+  <footer id="footer" class="footer-16 footer position-relative">
+    <div class="container">
+
+      <div class="footer-main" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-start">
+
+          <div class="col-lg-5">
+            <div class="brand-section">
+              <a href="index.html" class="logo d-flex align-items-center mb-4">
+                <span class="sitename">Clínica San Juan</span>
+              </a>
+              <p class="brand-description">"La clínica del pueblo" &mdash; Clínica integral con más de 25
+                especialidades médicas. Atención de emergencias las 24 horas, los 7 días de la semana. Más de 19 años
+                sirviendo a la comunidad de Jaén.</p>
+
+              <div class="contact-info mt-5">
+                <div class="contact-item">
+                  <i class="bi bi-geo-alt"></i>
+                  <span>Calle Túpac Amaru N° 695, Sector Morro Solar, Jaén 06801, Cajamarca, Perú</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-telephone"></i>
+                  <span>(076) 431864 &bull; 956 688 494 &bull; 992 173 464</span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-whatsapp"></i>
+                  <span><a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Cl%C3%ADnica%20San%20Juan" target="_blank" rel="noopener">WhatsApp: 956 143
+                      256</a></span>
+                </div>
+                <div class="contact-item">
+                  <i class="bi bi-envelope"></i>
+                  <span>Clinicasanjuansrl@gmail.com</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="footer-nav-wrapper">
+              <div class="row">
+
+                <div class="col-6 col-lg-4">
+                  <div class="nav-column">
+                    <h6>La Clínica</h6>
+                    <nav class="footer-nav">
+                      <a href="about.html">Nosotros</a>
+                      <a href="departments.html">Especialidades</a>
+                      <a href="departments.html">Servicios</a>
+                      <a href="doctors.html">Equipo Médico</a>
+                    </nav>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                  <div class="nav-column">
+                    <h6>Servicios</h6>
+                    <nav class="footer-nav">
+                      <a href="departments.html">Emergencias 24h</a>
+                      <a href="departments.html">Laboratorio y Rayos X</a>
+                      <a href="departments.html">Farmacia y Botica</a>
+                      <a href="departments.html">Internamiento</a>
+                    </nav>
+                  </div>
+                </div>
+
+                <div class="col-6 col-lg-4">
+                  <div class="nav-column">
+                    <h6>Síguenos</h6>
+                    <nav class="footer-nav">
+                      <a href="https://www.facebook.com/clinicasanjuan.jaen/?locale=es_LA" target="_blank"
+                        rel="noopener">Facebook</a>
+                      <a href="https://www.instagram.com/clinicasanjuan_jaen/?hl=es" target="_blank"
+                        rel="noopener">Instagram</a>
+                      <a href="https://www.tiktok.com/@clinicasanjuan.jaen" target="_blank" rel="noopener">TikTok</a>
+                      <a href="https://wa.me/51956143256?text=Hola%2C%20quiero%20reservar%20una%20cita%20m%C3%A9dica%20en%20Cl%C3%ADnica%20San%20Juan" target="_blank" rel="noopener">Reservar Cita</a>
+                    </nav>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="bottom-content" data-aos="fade-up" data-aos-delay="300">
+          <div class="row align-items-center">
+
+            <div class="col-lg-6">
+              <div class="copyright">
+                <p>© <span id="year"></span> <span class="sitename">Clínica San Juan</span>. Todos los derechos
+                  reservados.</p>
+              </div>
+            </div>
+
+            <div class="col-lg-6">
+              <div class="legal-links">
+                <a href="contact.html">Contacto</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#!" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+  <!-- Carrusel de Especialidades: controles izquierda/derecha -->
+  <script>
+    (function () {
+      var track = document.getElementById('specialtyCarousel');
+      var prevBtn = document.getElementById('specialtyPrev');
+      var nextBtn = document.getElementById('specialtyNext');
+      if (!track || !prevBtn || !nextBtn) return;
+
+      function getScrollStep() {
+        var firstSlide = track.querySelector('.specialty-slide');
+        if (!firstSlide) return 320;
+        var style = window.getComputedStyle(track);
+        var gap = parseFloat(style.gap || style.columnGap || 24);
+        return firstSlide.getBoundingClientRect().width + gap;
+      }
+
+      prevBtn.addEventListener('click', function () {
+        track.scrollBy({ left: -getScrollStep(), behavior: 'smooth' });
+      });
+
+      nextBtn.addEventListener('click', function () {
+        track.scrollBy({ left: getScrollStep(), behavior: 'smooth' });
+      });
+    })();
+  </script>
+
+  <!-- Video institucional (CTA): usa la API oficial de YouTube (YT.Player) en vez de
+       un <iframe> "a ciegas". Si YouTube reporta un error de reproducción (por ejemplo,
+       porque el propietario del video deshabilitó la incrustación en otros sitios),
+       se reemplaza automáticamente por un enlace limpio "Ver en YouTube", en vez de
+       mostrar la pantalla de error nativa de YouTube dentro de la clínica. -->
+  <script>
+    (function () {
+      var facade = document.getElementById('ytFacade');
+      if (!facade) return;
+
+      var videoId = facade.getAttribute('data-video-id');
+      var apiReadyCallbacks = [];
+      var apiTagInjected = false;
+
+      function loadYouTubeAPI(callback) {
+        if (window.YT && window.YT.Player) {
+          callback();
+          return;
+        }
+        apiReadyCallbacks.push(callback);
+        if (apiTagInjected) return;
+        apiTagInjected = true;
+
+        var previousCallback = window.onYouTubeIframeAPIReady;
+        window.onYouTubeIframeAPIReady = function () {
+          if (typeof previousCallback === 'function') previousCallback();
+          apiReadyCallbacks.forEach(function (cb) { cb(); });
+          apiReadyCallbacks = [];
+        };
+
+        var tag = document.createElement('script');
+        tag.src = 'https://www.youtube.com/iframe_api';
+        document.head.appendChild(tag);
+      }
+
+      function showFallbackLink(container) {
+        container.innerHTML = '';
+        var link = document.createElement('a');
+        link.href = 'https://www.youtube.com/watch?v=' + videoId;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.className = 'yt-fallback-link';
+        link.innerHTML = '<i class="bi bi-youtube"></i><span>Ver video en YouTube</span>';
+        container.appendChild(link);
+      }
+
+      function loadVideo() {
+        var container = facade.parentNode;
+        var playerHost = document.createElement('div');
+        playerHost.id = 'ytPlayerHost';
+        playerHost.className = 'yt-player-host';
+        facade.replaceWith(playerHost);
+
+        loadYouTubeAPI(function () {
+          try {
+            new YT.Player('ytPlayerHost', {
+              videoId: videoId,
+              playerVars: {
+                autoplay: 1,
+                rel: 0,
+                modestbranding: 1,
+                playsinline: 1
+              },
+              events: {
+                onError: function () {
+                  showFallbackLink(container);
+                }
+              }
+            });
+          } catch (err) {
+            showFallbackLink(container);
+          }
+        });
+      }
+
+      facade.addEventListener('click', loadVideo);
+      facade.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          loadVideo();
+        }
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
